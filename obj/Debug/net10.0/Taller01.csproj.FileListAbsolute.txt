@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\Taller POO\bin\Debug\net10.0\Taller01.exe
+C:\Users\User\Desktop\Taller POO\bin\Debug\net10.0\Taller01.deps.json
+C:\Users\User\Desktop\Taller POO\bin\Debug\net10.0\Taller01.runtimeconfig.json
+C:\Users\User\Desktop\Taller POO\bin\Debug\net10.0\Taller01.dll
+C:\Users\User\Desktop\Taller POO\bin\Debug\net10.0\Taller01.pdb
+C:\Users\User\Desktop\Taller POO\obj\Debug\net10.0\Taller01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Taller POO\obj\Debug\net10.0\Taller01.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Taller POO\obj\Debug\net10.0\Taller01.AssemblyInfo.cs
+C:\Users\User\Desktop\Taller POO\obj\Debug\net10.0\Taller01.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Taller POO\obj\Debug\net10.0\Taller01.dll
+C:\Users\User\Desktop\Taller POO\obj\Debug\net10.0\refint\Taller01.dll
+C:\Users\User\Desktop\Taller POO\obj\Debug\net10.0\Taller01.pdb
+C:\Users\User\Desktop\Taller POO\obj\Debug\net10.0\Taller01.genruntimeconfig.cache
+C:\Users\User\Desktop\Taller POO\obj\Debug\net10.0\ref\Taller01.dll
